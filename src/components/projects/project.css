@@ -1,0 +1,23 @@
+.project{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+.projectContainer{
+    background-color: #222222;
+    color: white;
+    border-radius: 10px;
+
+}
+.project-img{
+    border-radius: 10px 10px 0 0;
+}
+.link{
+    width: 20px;
+}
+.projectDetails{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}

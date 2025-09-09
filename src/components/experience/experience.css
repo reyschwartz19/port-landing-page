@@ -1,0 +1,13 @@
+.experience{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+.logos{
+    display: flex;
+    gap: 10px;
+}
+.logoImg{
+    width: 50px;
+}

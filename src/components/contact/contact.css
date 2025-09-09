@@ -1,0 +1,11 @@
+.contact{
+    background-color: #222222;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 300px;
+}
+.contact a{
+    color: blue;
+}
